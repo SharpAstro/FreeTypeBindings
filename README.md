@@ -1,3 +1,19 @@
+> [!IMPORTANT]
+> **This fork is archived and gets no more updates.** Please use one of these instead:
+>
+> - **[FreeTypeSharp](https://github.com/ryancheung/FreeTypeSharp)**, the project this was forked from, for .NET bindings to
+>   the native FreeType library. On Windows, Linux x64 and macOS, its version 3.1.0 also draws emoji fonts that store their
+>   glyphs as PNG pictures, such as Noto Color Emoji.
+> - **[SharpAstro.Fonts](https://github.com/SharpAstro/Fonts.Lib)**, our own font library in managed C#, with no native code.
+>   It draws outline fonts, COLR v0 and v1 colour glyphs, and Noto's PNG emoji (not yet Apple's `sbix` ones), and it is what
+>   our other projects use.
+>
+> The NuGet packages `SharpAstro.FreeTypeBindings` and `SharpAstro.FreeType` came from this fork and get no more updates
+> either. Their Windows libraries were built without PNG support, so such emoji do not load. On Linux and macOS they need
+> the machine's own libpng.
+
+The README of FreeTypeSharp, as it was forked, follows.
+
 # FreeTypeSharp
 [![Nuget](https://img.shields.io/nuget/v/FreeTypeSharp)](https://www.nuget.org/packages/FreeTypeSharp/)
 
